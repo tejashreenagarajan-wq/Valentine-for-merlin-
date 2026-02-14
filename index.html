@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Merlin 💖</title>
+<style>
+  body {
+    background: #ffe6f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    text-align: center;
+  }
+  .box {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  }
+  button {
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  .yes { background: #ff4d88; color: white; }
+  .no { background: #ccc; }
+</style>
+</head>
+
+<body>
+  <div class="box">
+    <h2>Merlin, will you be my Valentine? 💖</h2>
+    <button class="yes" onclick="yesClick()">Yes</button>
+    <button class="no" onmouseover="moveNo(this)">No</button>
+  </div>
+
+<script>
+function yesClick() {
+  document.body.innerHTML = "<h1>Yay! I love you, Merlin 💞</h1>";
+}
+
+function moveNo(btn) {
+  btn.style.position = "absolute";
+  btn.style.top = Math.random() * window.innerHeight + "px";
+  btn.style.left = Math.random() * window.innerWidth + "px";
+}
+</script>
+</body>
+</html>
